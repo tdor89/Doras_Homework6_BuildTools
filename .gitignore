@@ -1,0 +1,20 @@
+# Maven build output
+/target/
+
+# Ant build output
+/build/
+/dist/
+
+# IntelliJ IDEA
+/.idea/
+/out/
+*.iml
+*.iws
+*.ipr
+
+# Compiled Java files
+*.class
+
+# Operating system files
+.DS_Store
+Thumbs.db
